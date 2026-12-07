@@ -59,7 +59,7 @@ Toggle by clicking the level name in play mode
 ## FPS counter
 Toggle by pressing F
 
-<img width="306" height="66" alt="Screenshot 2026-12-07 221556" src="https://github.com/user-attachments/assets/e9971660-70ca-4569-a020-b74a16d38d40" />
+<img width="291" height="66" alt="Screenshot 2026-12-07 221729" src="https://github.com/user-attachments/assets/d65449e4-95a7-4615-bd7e-6b9d7dbf66e3" />
 
 ## Stretch anything
 You can now stretch circles. This is broken because Box2D (the physics engine) has no support for ovals. It will be only visually stretched. 
