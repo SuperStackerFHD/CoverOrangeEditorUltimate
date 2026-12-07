@@ -1,7 +1,7 @@
 # Cover Orange Editor Ultimate
 A big modification of Cover Orange Editor with new game features and many QOL updates to the editor.
 
-Download the game in .swf format by clicking on "Releases" to the right of this text! ->
+Download Release v1.0.0 here: https://github.com/SuperStackerFHD/CoverOrangeEditorUltimate/releases/tag/v1.0.0
 
 <img width="1799" height="1349" alt="Bild_2026_12_07_23_24_27_211" src="https://github.com/user-attachments/assets/236f22d3-228c-4987-a89c-e70a2e6961aa" />
 <img width="1799" height="1349" alt="Bild_2026_12_07_23_27_15_684" src="https://github.com/user-attachments/assets/2f397bdc-746a-4bd7-b987-5d873788b097" />
