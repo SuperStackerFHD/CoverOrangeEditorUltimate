@@ -68,6 +68,6 @@ The hitbox is still a circle, sized by its width (the true hitbox is shown with 
 <img width="844" height="597" alt="Screenshot 2026-12-07 221438" src="https://github.com/user-attachments/assets/e4cf167d-7b8c-40b7-85e5-d408f1bb5733" />
 
 ## Ruffle fix
-The original game was broke in ruffle. This mod fixes that issue so it's now fully functional in Ruffle, which means you can run the game on ARM CPUs and Android/iOS easily, might get a bit laggy though.
+The original game was broke in ruffle. This mod fixes that issue so it's now fully functional in Ruffle, which means you can run the game on ARM CPUs and Android/iOS easily, might get laggy though.
 
 <img width="390" height="844" alt="ruffle" src="https://github.com/user-attachments/assets/f88051d5-b832-4c9b-97ba-d45426f00d5e" />
