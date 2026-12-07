@@ -32,7 +32,7 @@ Bombs, if selected in edit mode, now show the area of objects they would hit and
 ## Bouncy Platforms
 <img width="1799" height="1349" alt="Bild_2026_12_07_22_08_57_105" src="https://github.com/user-attachments/assets/e05be588-52da-401c-8e58-74cc45783154" />
 
-## Droppable Fruits & Bombs, and added droppable bricks
+## Droppable Fruits & Bombs and bricks
 <img width="709" height="386" alt="Screenshot 2026-12-07 221048" src="https://github.com/user-attachments/assets/f63c12f0-b7ec-4e29-beb8-6118842ca40a" />
 <img width="1226" height="1070" alt="Screenshot 2026-12-07 221115" src="https://github.com/user-attachments/assets/dde091b8-89c9-42d1-bea5-0b938bc26af8" />
 
