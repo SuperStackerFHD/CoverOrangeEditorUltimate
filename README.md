@@ -3,8 +3,8 @@ A big modification of Cover Orange Editor with new game features and many QOL up
 
 Download the game in .swf format by clicking on "Releases" to the right of this text! ->
 
-<img width="1799" height="1349" alt="Bild_2026_12_07_22_07_30_50" src="https://github.com/user-attachments/assets/0976806f-4f66-42a3-bdc7-587910ede93c" />
-<img width="1799" height="1349" alt="Bild_2026_12_07_22_07_34_631" src="https://github.com/user-attachments/assets/c5d8f817-07b0-4430-97ce-c5853d0f765f" />
+<img width="1799" height="1349" alt="Bild_2026_12_07_23_24_27_211" src="https://github.com/user-attachments/assets/236f22d3-228c-4987-a89c-e70a2e6961aa" />
+<img width="1799" height="1349" alt="Bild_2026_12_07_23_24_30_540" src="https://github.com/user-attachments/assets/79b6fe97-ac9a-4afc-b71c-5e375c57fd11" />
 <img width="1799" height="1349" alt="Bild_2026_12_07_22_07_40_868" src="https://github.com/user-attachments/assets/80b83189-aa95-40f6-9359-427c515723db" />
 
 # New Features
