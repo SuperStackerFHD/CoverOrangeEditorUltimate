@@ -1,5 +1,6 @@
 # Cover Orange Editor Ultimate
 A big modification of Cover Orange Editor with new game features and many QOL updates to the editor.
+
 Download the game in .swf format by clicking on "Releases" to the right of this text!
 
 <img width="1799" height="1349" alt="Bild_2026_12_07_22_07_30_50" src="https://github.com/user-attachments/assets/0976806f-4f66-42a3-bdc7-587910ede93c" />
