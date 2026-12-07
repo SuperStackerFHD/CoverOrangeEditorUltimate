@@ -22,6 +22,10 @@ Resizing objects is now much easier & quicker
 
 <img width="1799" height="1349" alt="Bild_2026_12_07_22_08_17_926" src="https://github.com/user-attachments/assets/a8d121e0-aa2c-4050-b7e1-34cc61e7c353" />
 
+## Bomb explosion area
+Bombs now, if selected, show the area of objects they would hit and fruits that would die
+<img width="712" height="538" alt="Screenshot 2026-12-07 230751" src="https://github.com/user-attachments/assets/913507b8-9b8e-4a11-829b-617082d33633" />
+
 ## Diagonal Moving Platforms
 <img width="1799" height="1349" alt="Bild_2026_12_07_22_08_27_976" src="https://github.com/user-attachments/assets/d62f8849-2440-4bd2-b64f-38a2500e1485" />
 
