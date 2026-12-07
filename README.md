@@ -1,6 +1,7 @@
 # Cover Orange Editor Ultimate
-## [Download Release v1.0.0](https://github.com/SuperStackerFHD/CoverOrangeEditorUltimate/releases/download/v1.0.0/COVER_ORANGE_EDITOR_ULTIMATE_v1.0.0.swf):
+## [Download Release v1.0.0](https://github.com/SuperStackerFHD/CoverOrangeEditorUltimate/releases/download/v1.0.0/COVER_ORANGE_EDITOR_ULTIMATE_v1.0.0.swf)
 [Download Flash Player 11](https://archive.org/download/flashplayer_11/flashplayer_11.exe)
+
 [Ruffle Player](https://ruffle.rs/demo/)
 
 A big modification of Cover Orange Editor with new game features and many QOL updates to the editor.
